@@ -1,0 +1,6 @@
+#mirror images of numbers from 100-199
+
+for i in range(100, 200):
+    num = str(i)
+    mirror = num[::-1]
+    print(f"Mirror of {i} is {mirror}")
